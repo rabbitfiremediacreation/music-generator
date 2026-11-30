@@ -139,6 +139,24 @@ def page_start_d(c):
     footer(c, 5)
 
 
+def page_stems_d(c):
+    y = header(c, T("d8_01"), T("d8_02"))
+    y = h2(c, T("d8_03"), y)
+    y = para(c, T("d8_04"), M, y, W - 2 * M)
+    y -= 14
+    y = h2(c, T("d8_05"), y)
+    y = para(c, T("d8_06"), M, y, W - 2 * M)
+    y -= 8
+    rows = [[T("d8_07"), T("d8_08")], [T("d8_09"), T("d8_10")], [T("d8_11"), T("d8_12")], [T("d8_13"), T("d8_14")]]
+    y = table(c, rows, y, [150, W - 2 * M - 150])
+    y -= 8
+    y = note(c, T("d8_15"), y, GOLD, "Windows")
+    y -= 14
+    y = h2(c, T("d8_16"), y)
+    para(c, T("d8_17"), M, y, W - 2 * M)
+    footer(c, 6)
+
+
 def page_remote_d(c):
     y = header(c, T("d7_01"), T("d7_02"))
     y = h2(c, T("d7_03"), y)
@@ -154,7 +172,7 @@ def page_remote_d(c):
     y = code(c, T("d7_10"), M, y, W - 2 * M)
     y -= 10
     note(c, T("d7_11"), y, GOLD, "MCP")
-    footer(c, 6)
+    footer(c, 7)
 
 
 def page_daily_d(c):
@@ -179,13 +197,13 @@ def page_daily_d(c):
     y = table(c, rows, y, [190, W - 2 * M - 190])
     y -= 8
     para(c, T("d6_36"), M, y, W - 2 * M, small)
-    footer(c, 7)
+    footer(c, 8)
 
 
 c = canvas.Canvas(str(OUT), pagesize=A4)
 c.setTitle(T("title"))
 c.setAuthor("Alphatester")
-for fn in (page_cover_d, page_overview_d, page_mac_d, page_win_linux_d, page_start_d, page_remote_d, page_daily_d):
+for fn in (page_cover_d, page_overview_d, page_mac_d, page_win_linux_d, page_start_d, page_stems_d, page_remote_d, page_daily_d):
     fn(c)
     c.showPage()
 c.save()
