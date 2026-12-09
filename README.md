@@ -13,7 +13,7 @@ Eigene Songs lokal erzeugen – ohne Limits, ohne Abo, ohne Cloud. Web-Oberfläc
 | Start | herunterladen, öffnen, ein Assistent lädt die Modelle | Installer im Terminal bzw. PowerShell, Anleitung unten |
 | Download | [**Projektseite der Desktop-App**](https://rabbitfiremediacreation.github.io/music-generator-desktop/de/) (Version 0.3.0) · [alle Releases](https://github.com/rabbitfiremediacreation/music-generator-desktop/releases) | diese Seite, Abschnitt [Installation](#installation) |
 | Anleitung (PDF) | [Deutsch](Desktop-App-Anleitung.pdf) · [English](Desktop-App-Guide-EN.pdf) · [中文](Desktop-App-Guide-ZH.pdf) | [Deutsch](Installationsanleitung.pdf) · [English](Installation-Guide-EN.pdf) · [中文](Installation-Guide-ZH.pdf) |
-| Videos | [Desktop-App](https://youtu.be/utlWx3HEIAg) | [Windows](https://youtu.be/se2g3tRFzrg) · [Mac](https://youtu.be/FxNSXj_wMBQ) |
+| Videos | [Desktop-App](https://youtu.be/utlWx3HEIAg) · [Neu in 0.3.0 „fairydust“](https://youtu.be/31z7_N-XWLc) | [Windows](https://youtu.be/se2g3tRFzrg) · [Mac](https://youtu.be/FxNSXj_wMBQ) |
 
 Die Web-App bleibt bestehen (auch für Linux mit CUDA oder ROCm und ältere Macs). Neue Funktionen entstehen künftig in der Desktop-App. Windows-Web-App: [README-WINDOWS.md](README-WINDOWS.md).
 
